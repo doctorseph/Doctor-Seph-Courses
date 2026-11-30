@@ -36,7 +36,6 @@ This project is intended to be a human-first endeavor
 
 For individual access to the complete courses, they will be made available for purchase at www.DrSeph.com \
 For institutional or commercial licensing of my complete courses, please contact me at DrSeph@pm.me \
-I also offer discounted homeschool and teacher's licensing of my complete courses. \
 Please see the [FAQ](FAQ.md) or contact me for more information about licensing.
 
 To clarify, the complete courses use math animation videos produced by the code in this GitHub repository. \
