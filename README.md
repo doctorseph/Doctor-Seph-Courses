@@ -6,8 +6,9 @@ Within the individual course directories (e.g., Pre-Algebra -> Lecture 1), open 
 
 Here is a **tentative release schedule for the completed courses** that will be available for purchase:
 
-Apr. 2027: Pre-Algebra, Algebra \
-Jun. 2027: Pre-Calculus, Statistics \
+Mar. 2027: Pre-Algebra, Algebra \
+May. 2027: Pre-Calculus, Statistics \
+Jun. 2027: Contemporary Math (Quantitative Reasoning) \
 Aug. 2027: Calculus 1, Calculus 2 \
 Oct. 2027: Calculus 3 \
 Dec. 2027: Discrete Mathematics \
