@@ -2,7 +2,7 @@
 
 In this repository, you will find my collection of courses including the raw Python code using the Manim library, Jupyter Notebook files, and individual lecture video files *before editing and adding my voiceover narration and lacking additional materials that will not be included in this repository*.
 
-Please see [FAQ.md](FAQ.md) for answers to common questions about my courses.
+Please see the [FAQ](FAQ.md) for answers to common questions about my courses.
 
 Within the individual course directories (e.g., Pre-Algebra -> Lecture 1), open the .md files to display the code and in-line output videos that demonstrate my creative process.
 
