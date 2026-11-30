@@ -4,6 +4,9 @@ In this repository, you will find my collection of courses including the raw Pyt
 
 Please see the [FAQ](FAQ.md) for answers to common questions about my courses.
 
+Once available, courses will be sold for $25 each. \
+This is intended to make access to high-quality math courses affordable (while still allowing me to pay the bills).
+
 Within the individual course directories (e.g., Pre-Algebra -> Lecture 1), open the .md files to display the code and in-line output videos that demonstrate my creative process.
 
 Here is a **tentative release schedule for the completed courses** that will be available for purchase:
