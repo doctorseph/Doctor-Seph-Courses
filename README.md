@@ -1,6 +1,8 @@
 # Dr. Seph's Courses
 
-My collection of courses including the raw Python code using the Manim library, Jupyter Notebook files, and individual lecture video files before editing and adding my voiceover narration. Open the .md files to display the code and in-line output videos that demonstrate my creative process.
+In this repository, you will find my collection of courses including the raw Python code using the Manim library, Jupyter Notebook files, and individual lecture video files *before editing and adding my voiceover narration and lacking additional materials that will not be included in this repository*. 
+
+Within the individual course directories (e.g., Pre-Algebra -> Lecture 1), open the .md files to display the code and in-line output videos that demonstrate my creative process.
 
 Here is a **tentative release schedule for the completed courses** that will be available for purchase:
 
@@ -21,6 +23,19 @@ All published lectures will be edited and narrated by me
 
 No AI will be used in the production process (no AI voiceovers, AI coding, AI-generated assets, etc.) \
 This project is intended to be a human-first endeavor
+
+---
+
+### Open-Source Code, Licensing, and Copyright Distinctions
+
+For individual access to the complete courses, they will be made available for purchase at www.DrSeph.com \
+For institutional or commercial licensing of my complete courses, please contact me at DrSeph@pm.me
+
+To clarify, the complete courses use math animation videos produced by the code in this GitHub repository. \
+The complete courses also include narration, editing, and other materials not found in this GitHub repository.
+
+All material in this GitHub repository is open-source under the MIT License. \
+The complete courses available for purchase are under copyright protections.
 
 ---
 
