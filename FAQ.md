@@ -15,6 +15,13 @@ If you will be teaching multiple homeschool students, please contact me for a di
 If you are only teaching one homeschool student, you may acquire individual access at www.DrSeph.com \
 Please note that the courses may not provide all of the material required for homeschooling compliance, you will have to ensure that you provide that in addition to my courses.
 
+PARENTS
+
+My courses can be useful for helping your student(s) study for their middle- and high-school math courses. \
+Teachers typically don't offer students a full lecture suite to access outside of class. \
+My courses can provide them with high-quality lectures and additional study materials that will assist them with their studies. \
+If you are interested in purchasing my courses for your children, please visit www.DrSeph.com
+
 TEACHERS & PROFESSORS
 
 Additionally, my courses are useful for teachers of all levels so that they can acquire a collection of high-quality lecture videos for their students to access from home. \
