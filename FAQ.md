@@ -34,3 +34,9 @@ No, due to the requirements of accreditation my courses are not accredited.
 ### Do your courses grant college credit?
 
 No, due to the lack of accreditation, I cannot offer college credit for these courses.
+
+### Are your courses open-source?
+
+No, my complete courses that are available for purchase are not open-source. \
+The complete courses are copyright protected. \
+However, all of the material in the GitHub repository is open-source and available to use in accordance with the MIT License.
