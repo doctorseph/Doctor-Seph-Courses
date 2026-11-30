@@ -42,7 +42,7 @@ The complete courses available for purchase are under copyright protections.
 
 ---
 
-### Some positive feedback my students have given me during my professorship between 2022-2026:
+### Some positive feedback my students have given me during my professorship between 2022-2026
 
 **Fall 2022**
 
